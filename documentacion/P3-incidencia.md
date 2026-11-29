@@ -35,6 +35,21 @@ Ejecutar python -m unittest -v y verificar el fallo de test_umbral.
 - Prueba fallida: test_umbral.
 - Error: AssertionError: 100 != 90.
 
+
 ## Verificacion del cambio
 
-Pendiente de correccion y segunda ejecucion.
+- Commit correctivo: 0e506ad.
+- Pruebas ejecutadas: 4.
+- Pruebas aprobadas: 4.
+- Pruebas fallidas: 0.
+- Porcentaje de aprobacion: 100 %.
+- Hallazgos de Ruff: 0.
+- Requisito RQ-02: Validado.
+
+## Evidencias
+
+- [Commit correctivo](https://github.com/gsayag/laboratorio-10-cmmi/commit/0e506ad)
+- [Segunda ejecucion](https://github.com/gsayag/laboratorio-10-cmmi/actions/runs/46263184051/job/141347229826)
+- [Incidencia INC-01](https://github.com/gsayag/laboratorio-10-cmmi/issues/1)
+
+La correccion fue verificada satisfactoriamente y cumple los criterios de cierre.
